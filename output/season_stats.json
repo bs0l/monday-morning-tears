@@ -4937,32 +4937,17 @@
     "mostWeeklyHighScores": {
       "owner": "Carl Cummins",
       "owners": [
-        "Carl Cummins",
-        "john crawford"
+        "Carl Cummins"
       ],
-      "count": 3,
-      "tied": true,
+      "count": 4,
+      "tied": false,
       "games": [
-        {
-          "owner": "john crawford",
-          "week": 1,
-          "matchupPeriodId": 1,
-          "teamId": 13,
-          "score": 147.9
-        },
         {
           "owner": "Carl Cummins",
           "week": 2,
           "matchupPeriodId": 2,
           "teamId": 3,
           "score": 121.86
-        },
-        {
-          "owner": "john crawford",
-          "week": 5,
-          "matchupPeriodId": 5,
-          "teamId": 13,
-          "score": 143.3
         },
         {
           "owner": "Carl Cummins",
@@ -4972,18 +4957,18 @@
           "score": 131.38
         },
         {
-          "owner": "john crawford",
-          "week": 10,
-          "matchupPeriodId": 10,
-          "teamId": 13,
-          "score": 152.52
-        },
-        {
           "owner": "Carl Cummins",
           "week": 11,
           "matchupPeriodId": 11,
           "teamId": 3,
           "score": 141.44
+        },
+        {
+          "owner": "Carl Cummins",
+          "week": 12,
+          "matchupPeriodId": 12,
+          "teamId": 3,
+          "score": 141.62
         }
       ]
     },
@@ -5043,7 +5028,7 @@
     "bestBenchWarmers": {
       "owner": "Bill Solecki",
       "teamName": "Bovine University Stampede",
-      "benchPoints": 631.3199999999998
+      "benchPoints": 681.3599999999998
     },
     "weeklyHighPayouts": [
       {
@@ -5100,6 +5085,11 @@
         "owner": "Carl Cummins",
         "amount": 9,
         "week": 11
+      },
+      {
+        "owner": "Carl Cummins",
+        "amount": 10,
+        "week": 12
       }
     ],
     "consolationPayouts": [
@@ -5126,8 +5116,8 @@
           "owner": "Randell Crawford",
           "player": "James Cook III",
           "roundKept": 1,
-          "pointsScored": 360.6,
-          "pointsThroughWeek": 12,
+          "pointsScored": 398.6,
+          "pointsThroughWeek": 13,
           "roundAvgPoints": null,
           "pointsVsAvg": null,
           "pointsVsAvgPct": null,
@@ -5140,8 +5130,8 @@
           "owner": "John Artiglier",
           "player": "Jaxon Smith-Njigba",
           "roundKept": 3,
-          "pointsScored": 447.32,
-          "pointsThroughWeek": 12,
+          "pointsScored": 493.92,
+          "pointsThroughWeek": 13,
           "roundAvgPoints": null,
           "pointsVsAvg": null,
           "pointsVsAvgPct": null,
@@ -5155,7 +5145,7 @@
           "player": "Kenneth Walker III",
           "roundKept": 4,
           "pointsScored": 366.8,
-          "pointsThroughWeek": 12,
+          "pointsThroughWeek": 13,
           "roundAvgPoints": null,
           "pointsVsAvg": null,
           "pointsVsAvgPct": null,
@@ -5168,8 +5158,8 @@
           "owner": "John Crawford",
           "player": "David Montgomery",
           "roundKept": 5,
-          "pointsScored": 111.8,
-          "pointsThroughWeek": 12,
+          "pointsScored": 123.6,
+          "pointsThroughWeek": 13,
           "roundAvgPoints": null,
           "pointsVsAvg": null,
           "pointsVsAvgPct": null,
@@ -5183,7 +5173,7 @@
           "player": "Brock Bowers",
           "roundKept": 9,
           "pointsScored": 249.6,
-          "pointsThroughWeek": 12,
+          "pointsThroughWeek": 13,
           "roundAvgPoints": null,
           "pointsVsAvg": null,
           "pointsVsAvgPct": null,
@@ -5196,8 +5186,8 @@
           "owner": "Carl Cummins",
           "player": "Javonte Williams",
           "roundKept": 10,
-          "pointsScored": 354.8,
-          "pointsThroughWeek": 12,
+          "pointsScored": 418.4,
+          "pointsThroughWeek": 13,
           "roundAvgPoints": null,
           "pointsVsAvg": null,
           "pointsVsAvgPct": null,
@@ -5210,8 +5200,8 @@
           "owner": "Mike Kovacs",
           "player": "Jayden Daniels",
           "roundKept": 13,
-          "pointsScored": 285.04,
-          "pointsThroughWeek": 12,
+          "pointsScored": 299.24,
+          "pointsThroughWeek": 13,
           "roundAvgPoints": null,
           "pointsVsAvg": null,
           "pointsVsAvgPct": null,
@@ -5225,7 +5215,7 @@
           "player": "Bhayshul Tuten",
           "roundKept": 14,
           "pointsScored": 290.6,
-          "pointsThroughWeek": 12,
+          "pointsThroughWeek": 13,
           "roundAvgPoints": null,
           "pointsVsAvg": null,
           "pointsVsAvgPct": null,

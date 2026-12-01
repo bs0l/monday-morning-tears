@@ -3805,11 +3805,27 @@
             ]
           },
           {
+            "player": "Antonio Williams",
+            "teamCount": 2,
+            "teams": [
+              "Bill Solecki",
+              "Phil Torres"
+            ]
+          },
+          {
             "player": "Keenan Allen",
             "teamCount": 2,
             "teams": [
               "Carl Cummins",
               "Ben Bingert"
+            ]
+          },
+          {
+            "player": "Rams D/ST",
+            "teamCount": 2,
+            "teams": [
+              "Carl Cummins",
+              "john crawford"
             ]
           },
           {
@@ -3829,8 +3845,8 @@
           "Carl Cummins": 4,
           "Ray Engleking": 3,
           "Randell Crawford": 2,
-          "Phil Torres": 1,
-          "john crawford": 2,
+          "Phil Torres": 2,
+          "john crawford": 3,
           "John Artiglier": 2
         },
         "sameWeekAddsFlagged": 0
@@ -3843,10 +3859,10 @@
       "Ben Bingert": 35,
       "Bill Solecki": 68,
       "Mike Kovacs": 53,
-      "Phil Torres": 32,
+      "Phil Torres": 33,
       "Randell Crawford": 37,
       "Joe Jaramillo": 15,
-      "john crawford": 12
+      "john crawford": 13
     },
     "allTimeSameWeekAddsFlagged": 4
   },
@@ -7269,11 +7285,27 @@
               ]
             },
             {
+              "player": "Antonio Williams",
+              "teamCount": 2,
+              "teams": [
+                "Bill Solecki",
+                "Phil Torres"
+              ]
+            },
+            {
               "player": "Keenan Allen",
               "teamCount": 2,
               "teams": [
                 "Carl Cummins",
                 "Ben Bingert"
+              ]
+            },
+            {
+              "player": "Rams D/ST",
+              "teamCount": 2,
+              "teams": [
+                "Carl Cummins",
+                "john crawford"
               ]
             },
             {
@@ -7293,8 +7325,8 @@
             "Carl Cummins": 4,
             "Ray Engleking": 3,
             "Randell Crawford": 2,
-            "Phil Torres": 1,
-            "john crawford": 2,
+            "Phil Torres": 2,
+            "john crawford": 3,
             "John Artiglier": 2
           },
           "sameWeekAddsFlagged": 0
@@ -7307,10 +7339,10 @@
         "Ben Bingert": 30,
         "Mike Kovacs": 49,
         "Bill Solecki": 50,
-        "Phil Torres": 28,
+        "Phil Torres": 29,
         "Randell Crawford": 33,
         "Joe Jaramillo": 13,
-        "john crawford": 11
+        "john crawford": 12
       },
       "allTimeSameWeekAddsFlagged": 3
     }

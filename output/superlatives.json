@@ -979,12 +979,6 @@
     ],
     "fewestPointsAgainstSeasons": [
       {
-        "owner": "Joe Jaramillo",
-        "teamName": "OnlyIfIHadA2TE",
-        "year": 2026,
-        "pointsAgainst": 968.38
-      },
-      {
         "owner": "Randell Crawford",
         "teamName": "oh no its John Snooooooow",
         "year": 2015,
@@ -1007,6 +1001,12 @@
         "teamName": "Really Just Sean Kessell",
         "year": 2015,
         "pointsAgainst": 1063.92
+      },
+      {
+        "owner": "Mike Kovacs",
+        "teamName": "Why Pass to Top Wide Receivers?",
+        "year": 2017,
+        "pointsAgainst": 1065.4
       }
     ]
   }
