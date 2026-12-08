@@ -4918,9 +4918,10 @@
       "owner": "Randell Crawford",
       "length": 5,
       "owners": [
-        "Randell Crawford"
+        "Randell Crawford",
+        "Ray Engleking"
       ],
-      "tied": false,
+      "tied": true,
       "streaks": [
         {
           "owner": "Randell Crawford",
@@ -4930,6 +4931,16 @@
             3,
             4,
             5
+          ]
+        },
+        {
+          "owner": "Ray Engleking",
+          "weeks": [
+            9,
+            10,
+            11,
+            12,
+            13
           ]
         }
       ]
@@ -5028,7 +5039,7 @@
     "bestBenchWarmers": {
       "owner": "Bill Solecki",
       "teamName": "Bovine University Stampede",
-      "benchPoints": 681.3599999999998
+      "benchPoints": 705.0399999999997
     },
     "weeklyHighPayouts": [
       {
@@ -5090,6 +5101,11 @@
         "owner": "Carl Cummins",
         "amount": 10,
         "week": 12
+      },
+      {
+        "owner": "Phil Torres",
+        "amount": 10,
+        "week": 13
       }
     ],
     "consolationPayouts": [
@@ -5116,12 +5132,11 @@
           "owner": "Randell Crawford",
           "player": "James Cook III",
           "roundKept": 1,
-          "pointsScored": 398.6,
-          "pointsThroughWeek": 13,
-          "roundAvgPoints": null,
-          "pointsVsAvg": null,
-          "pointsVsAvgPct": null,
-          "verdict": "TBD",
+          "pointsScored": 425.2,
+          "roundAvgPoints": 419.73,
+          "pointsVsAvg": 5.47,
+          "pointsVsAvgPct": 0.013,
+          "verdict": "AVERAGE",
           "droppedMidSeason": false,
           "lastActiveWeek": null,
           "note": null
@@ -5130,12 +5145,11 @@
           "owner": "John Artiglier",
           "player": "Jaxon Smith-Njigba",
           "roundKept": 3,
-          "pointsScored": 493.92,
-          "pointsThroughWeek": 13,
-          "roundAvgPoints": null,
-          "pointsVsAvg": null,
-          "pointsVsAvgPct": null,
-          "verdict": "TBD",
+          "pointsScored": 502.32,
+          "roundAvgPoints": 244.93,
+          "pointsVsAvg": 257.39,
+          "pointsVsAvgPct": 1.0509,
+          "verdict": "STEAL",
           "droppedMidSeason": false,
           "lastActiveWeek": null,
           "note": null
@@ -5144,12 +5158,11 @@
           "owner": "Phil Torres",
           "player": "Kenneth Walker III",
           "roundKept": 4,
-          "pointsScored": 366.8,
-          "pointsThroughWeek": 13,
-          "roundAvgPoints": null,
-          "pointsVsAvg": null,
-          "pointsVsAvgPct": null,
-          "verdict": "TBD",
+          "pointsScored": 401.8,
+          "roundAvgPoints": 249.97,
+          "pointsVsAvg": 151.83,
+          "pointsVsAvgPct": 0.6074,
+          "verdict": "STEAL",
           "droppedMidSeason": false,
           "lastActiveWeek": null,
           "note": null
@@ -5158,12 +5171,11 @@
           "owner": "John Crawford",
           "player": "David Montgomery",
           "roundKept": 5,
-          "pointsScored": 123.6,
-          "pointsThroughWeek": 13,
-          "roundAvgPoints": null,
-          "pointsVsAvg": null,
-          "pointsVsAvgPct": null,
-          "verdict": "TBD",
+          "pointsScored": 135.4,
+          "roundAvgPoints": 194.91,
+          "pointsVsAvg": -59.51,
+          "pointsVsAvgPct": -0.3053,
+          "verdict": "BUST",
           "droppedMidSeason": false,
           "lastActiveWeek": null,
           "note": null
@@ -5173,25 +5185,23 @@
           "player": "Brock Bowers",
           "roundKept": 9,
           "pointsScored": 249.6,
-          "pointsThroughWeek": 13,
-          "roundAvgPoints": null,
-          "pointsVsAvg": null,
-          "pointsVsAvgPct": null,
-          "verdict": "TBD",
-          "droppedMidSeason": false,
-          "lastActiveWeek": null,
+          "roundAvgPoints": 171.64,
+          "pointsVsAvg": 77.96,
+          "pointsVsAvgPct": 0.4542,
+          "verdict": "STEAL",
+          "droppedMidSeason": true,
+          "lastActiveWeek": 11,
           "note": null
         },
         {
           "owner": "Carl Cummins",
           "player": "Javonte Williams",
           "roundKept": 10,
-          "pointsScored": 418.4,
-          "pointsThroughWeek": 13,
-          "roundAvgPoints": null,
-          "pointsVsAvg": null,
-          "pointsVsAvgPct": null,
-          "verdict": "TBD",
+          "pointsScored": 430.6,
+          "roundAvgPoints": 130.52,
+          "pointsVsAvg": 300.08,
+          "pointsVsAvgPct": 2.2991,
+          "verdict": "STEAL",
           "droppedMidSeason": false,
           "lastActiveWeek": null,
           "note": null
@@ -5200,12 +5210,11 @@
           "owner": "Mike Kovacs",
           "player": "Jayden Daniels",
           "roundKept": 13,
-          "pointsScored": 299.24,
-          "pointsThroughWeek": 13,
-          "roundAvgPoints": null,
-          "pointsVsAvg": null,
-          "pointsVsAvgPct": null,
-          "verdict": "TBD",
+          "pointsScored": 300.04,
+          "roundAvgPoints": 248.64,
+          "pointsVsAvg": 51.4,
+          "pointsVsAvgPct": 0.2067,
+          "verdict": "STEAL",
           "droppedMidSeason": false,
           "lastActiveWeek": null,
           "note": null
@@ -5215,13 +5224,12 @@
           "player": "Bhayshul Tuten",
           "roundKept": 14,
           "pointsScored": 290.6,
-          "pointsThroughWeek": 13,
-          "roundAvgPoints": null,
-          "pointsVsAvg": null,
-          "pointsVsAvgPct": null,
-          "verdict": "TBD",
-          "droppedMidSeason": false,
-          "lastActiveWeek": null,
+          "roundAvgPoints": 135.21,
+          "pointsVsAvg": 155.39,
+          "pointsVsAvgPct": 1.1492,
+          "verdict": "STEAL",
+          "droppedMidSeason": true,
+          "lastActiveWeek": 12,
           "note": null
         }
       ]

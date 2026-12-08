@@ -114,16 +114,16 @@
     ],
     "2026": [
       {
+        "player": "Browns D/ST",
+        "count": 3
+      },
+      {
         "player": "Jacoby Brissett",
         "count": 3
       },
       {
-        "player": "Patriots D/ST",
-        "count": 2
-      },
-      {
-        "player": "Browns D/ST",
-        "count": 2
+        "player": "Rams D/ST",
+        "count": 3
       }
     ]
   },
@@ -3611,12 +3611,30 @@
             ]
           },
           {
+            "player": "Tyler Allgeier",
+            "teamCount": 3,
+            "teams": [
+              "Joe Jaramillo",
+              "Carl Cummins",
+              "Ray Engleking"
+            ]
+          },
+          {
             "player": "Kaelon Black",
             "teamCount": 3,
             "teams": [
               "Bill Solecki",
               "Ben Bingert",
               "Ray Engleking"
+            ]
+          },
+          {
+            "player": "Bills D/ST",
+            "teamCount": 3,
+            "teams": [
+              "Phil Torres",
+              "Carl Cummins",
+              "Ben Bingert"
             ]
           },
           {
@@ -3645,14 +3663,6 @@
             ]
           },
           {
-            "player": "Tyler Allgeier",
-            "teamCount": 2,
-            "teams": [
-              "Joe Jaramillo",
-              "Carl Cummins"
-            ]
-          },
-          {
             "player": "Buccaneers D/ST",
             "teamCount": 2,
             "teams": [
@@ -3674,6 +3684,14 @@
             "teams": [
               "John Artiglier",
               "Joe Jaramillo"
+            ]
+          },
+          {
+            "player": "Lions D/ST",
+            "teamCount": 2,
+            "teams": [
+              "Ben Bingert",
+              "Bill Solecki"
             ]
           },
           {
@@ -3706,14 +3724,6 @@
             "teams": [
               "John Artiglier",
               "Phil Torres"
-            ]
-          },
-          {
-            "player": "Bills D/ST",
-            "teamCount": 2,
-            "teams": [
-              "Phil Torres",
-              "Carl Cummins"
             ]
           },
           {
@@ -3821,6 +3831,14 @@
             ]
           },
           {
+            "player": "Browns D/ST",
+            "teamCount": 2,
+            "teams": [
+              "Bill Solecki",
+              "john crawford"
+            ]
+          },
+          {
             "player": "Rams D/ST",
             "teamCount": 2,
             "teams": [
@@ -3835,34 +3853,50 @@
               "Randell Crawford",
               "Ray Engleking"
             ]
+          },
+          {
+            "player": "Packers D/ST",
+            "teamCount": 2,
+            "teams": [
+              "Randell Crawford",
+              "john crawford"
+            ]
+          },
+          {
+            "player": "Eagles D/ST",
+            "teamCount": 2,
+            "teams": [
+              "john crawford",
+              "Phil Torres"
+            ]
           }
         ],
         "teamTally": {
-          "Bill Solecki": 3,
+          "Bill Solecki": 4,
           "Mike Kovacs": 5,
-          "Ben Bingert": 6,
+          "Ben Bingert": 7,
           "Joe Jaramillo": 2,
           "Carl Cummins": 4,
-          "Ray Engleking": 3,
+          "Ray Engleking": 4,
           "Randell Crawford": 2,
-          "Phil Torres": 2,
-          "john crawford": 3,
+          "Phil Torres": 3,
+          "john crawford": 5,
           "John Artiglier": 2
         },
         "sameWeekAddsFlagged": 0
       }
     },
     "allTimeTeamTally": {
-      "Ray Engleking": 36,
+      "Ray Engleking": 37,
       "John Artiglier": 37,
       "Carl Cummins": 48,
-      "Ben Bingert": 35,
-      "Bill Solecki": 68,
+      "Ben Bingert": 36,
+      "Bill Solecki": 69,
       "Mike Kovacs": 53,
-      "Phil Torres": 33,
+      "Phil Torres": 34,
       "Randell Crawford": 37,
       "Joe Jaramillo": 15,
-      "john crawford": 13
+      "john crawford": 15
     },
     "allTimeSameWeekAddsFlagged": 4
   },
@@ -3982,16 +4016,16 @@
       ],
       "2026": [
         {
+          "player": "Browns D/ST",
+          "count": 3
+        },
+        {
           "player": "Jacoby Brissett",
           "count": 3
         },
         {
-          "player": "Patriots D/ST",
-          "count": 2
-        },
-        {
-          "player": "Browns D/ST",
-          "count": 2
+          "player": "Rams D/ST",
+          "count": 3
         }
       ]
     },
@@ -7091,12 +7125,30 @@
               ]
             },
             {
+              "player": "Tyler Allgeier",
+              "teamCount": 3,
+              "teams": [
+                "Joe Jaramillo",
+                "Carl Cummins",
+                "Ray Engleking"
+              ]
+            },
+            {
               "player": "Kaelon Black",
               "teamCount": 3,
               "teams": [
                 "Bill Solecki",
                 "Ben Bingert",
                 "Ray Engleking"
+              ]
+            },
+            {
+              "player": "Bills D/ST",
+              "teamCount": 3,
+              "teams": [
+                "Phil Torres",
+                "Carl Cummins",
+                "Ben Bingert"
               ]
             },
             {
@@ -7125,14 +7177,6 @@
               ]
             },
             {
-              "player": "Tyler Allgeier",
-              "teamCount": 2,
-              "teams": [
-                "Joe Jaramillo",
-                "Carl Cummins"
-              ]
-            },
-            {
               "player": "Buccaneers D/ST",
               "teamCount": 2,
               "teams": [
@@ -7154,6 +7198,14 @@
               "teams": [
                 "John Artiglier",
                 "Joe Jaramillo"
+              ]
+            },
+            {
+              "player": "Lions D/ST",
+              "teamCount": 2,
+              "teams": [
+                "Ben Bingert",
+                "Bill Solecki"
               ]
             },
             {
@@ -7186,14 +7238,6 @@
               "teams": [
                 "John Artiglier",
                 "Phil Torres"
-              ]
-            },
-            {
-              "player": "Bills D/ST",
-              "teamCount": 2,
-              "teams": [
-                "Phil Torres",
-                "Carl Cummins"
               ]
             },
             {
@@ -7301,6 +7345,14 @@
               ]
             },
             {
+              "player": "Browns D/ST",
+              "teamCount": 2,
+              "teams": [
+                "Bill Solecki",
+                "john crawford"
+              ]
+            },
+            {
               "player": "Rams D/ST",
               "teamCount": 2,
               "teams": [
@@ -7315,34 +7367,50 @@
                 "Randell Crawford",
                 "Ray Engleking"
               ]
+            },
+            {
+              "player": "Packers D/ST",
+              "teamCount": 2,
+              "teams": [
+                "Randell Crawford",
+                "john crawford"
+              ]
+            },
+            {
+              "player": "Eagles D/ST",
+              "teamCount": 2,
+              "teams": [
+                "john crawford",
+                "Phil Torres"
+              ]
             }
           ],
           "teamTally": {
-            "Bill Solecki": 3,
+            "Bill Solecki": 4,
             "Mike Kovacs": 5,
-            "Ben Bingert": 6,
+            "Ben Bingert": 7,
             "Joe Jaramillo": 2,
             "Carl Cummins": 4,
-            "Ray Engleking": 3,
+            "Ray Engleking": 4,
             "Randell Crawford": 2,
-            "Phil Torres": 2,
-            "john crawford": 3,
+            "Phil Torres": 3,
+            "john crawford": 5,
             "John Artiglier": 2
           },
           "sameWeekAddsFlagged": 0
         }
       },
       "allTimeTeamTally": {
-        "Ray Engleking": 30,
+        "Ray Engleking": 31,
         "John Artiglier": 35,
         "Carl Cummins": 36,
-        "Ben Bingert": 30,
+        "Ben Bingert": 31,
         "Mike Kovacs": 49,
-        "Bill Solecki": 50,
-        "Phil Torres": 29,
+        "Bill Solecki": 51,
+        "Phil Torres": 30,
         "Randell Crawford": 33,
         "Joe Jaramillo": 13,
-        "john crawford": 12
+        "john crawford": 14
       },
       "allTimeSameWeekAddsFlagged": 3
     }

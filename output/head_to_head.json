@@ -6444,22 +6444,22 @@
     },
     "john crawford": {
       "wins": 4,
-      "losses": 1,
+      "losses": 2,
       "ties": 0,
-      "winPercentage": 0.8,
-      "totalGames": 5,
-      "pointsFor": 594.0,
-      "pointsAgainst": 531.0,
-      "avgPointsFor": 118.8,
-      "avgPointsAgainst": 106.2,
+      "winPercentage": 0.6666666666666666,
+      "totalGames": 6,
+      "pointsFor": 684.2,
+      "pointsAgainst": 657.9,
+      "avgPointsFor": 114.03333333333335,
+      "avgPointsAgainst": 109.64999999999999,
       "highestScore": 133.02,
-      "lowestScore": 101.04,
+      "lowestScore": 90.2,
       "biggestWin": 25.80000000000001,
       "closestWin": 5.240000000000009,
       "longestWinStreak": 4,
       "currentStreak": {
         "type": "LOSS",
-        "length": 1
+        "length": 2
       },
       "matchups": [
         {
@@ -6606,6 +6606,35 @@
             ]
           },
           "winner": "AWAY"
+        },
+        {
+          "year": 2026,
+          "week": 13,
+          "weeks": [
+            13
+          ],
+          "isTwoWeek": false,
+          "matchupPeriodId": 13,
+          "isPlayoff": false,
+          "home": {
+            "teamId": 13,
+            "teamName": "Paintin Peyton",
+            "owner": "john crawford",
+            "score": 126.9,
+            "weeklyScores": [
+              126.9
+            ]
+          },
+          "away": {
+            "teamId": 1,
+            "teamName": "Bovine University Stampede",
+            "owner": "Bill Solecki",
+            "score": 90.2,
+            "weeklyScores": [
+              90.2
+            ]
+          },
+          "winner": "HOME"
         }
       ]
     }
@@ -15737,22 +15766,22 @@
     },
     "Joe Jaramillo": {
       "wins": 4,
-      "losses": 3,
+      "losses": 4,
       "ties": 0,
-      "winPercentage": 0.5714285714285714,
-      "totalGames": 7,
-      "pointsFor": 814.94,
-      "pointsAgainst": 752.28,
-      "avgPointsFor": 116.42,
-      "avgPointsAgainst": 107.46857142857142,
+      "winPercentage": 0.5,
+      "totalGames": 8,
+      "pointsFor": 891.1400000000001,
+      "pointsAgainst": 859.62,
+      "avgPointsFor": 111.39250000000001,
+      "avgPointsAgainst": 107.4525,
       "highestScore": 155.68,
-      "lowestScore": 79.1,
+      "lowestScore": 76.2,
       "biggestWin": 52.38000000000001,
       "closestWin": 3.8599999999999994,
       "longestWinStreak": 3,
       "currentStreak": {
         "type": "LOSS",
-        "length": 2
+        "length": 3
       },
       "matchups": [
         {
@@ -15957,6 +15986,35 @@
             ]
           },
           "winner": "AWAY"
+        },
+        {
+          "year": 2026,
+          "week": 13,
+          "weeks": [
+            13
+          ],
+          "isTwoWeek": false,
+          "matchupPeriodId": 13,
+          "isPlayoff": false,
+          "home": {
+            "teamId": 14,
+            "teamName": "OnlyIfIHadA2TE",
+            "owner": "Joe Jaramillo",
+            "score": 107.34,
+            "weeklyScores": [
+              107.34
+            ]
+          },
+          "away": {
+            "teamId": 2,
+            "teamName": "Chasing McBride",
+            "owner": "Mike Kovacs",
+            "score": 76.2,
+            "weeklyScores": [
+              76.2
+            ]
+          },
+          "winner": "HOME"
         }
       ]
     },
@@ -18469,14 +18527,14 @@
     },
     "Phil Torres": {
       "wins": 13,
-      "losses": 13,
+      "losses": 14,
       "ties": 0,
-      "winPercentage": 0.5,
-      "totalGames": 26,
-      "pointsFor": 2647.7799999999997,
-      "pointsAgainst": 2690.06,
-      "avgPointsFor": 101.8376923076923,
-      "avgPointsAgainst": 103.46384615384615,
+      "winPercentage": 0.48148148148148145,
+      "totalGames": 27,
+      "pointsFor": 2757.9799999999996,
+      "pointsAgainst": 2832.58,
+      "avgPointsFor": 102.14740740740739,
+      "avgPointsAgainst": 104.91037037037037,
       "highestScore": 178.62,
       "lowestScore": 55.32,
       "biggestWin": 79.49999999999999,
@@ -18484,7 +18542,7 @@
       "longestWinStreak": 6,
       "currentStreak": {
         "type": "LOSS",
-        "length": 1
+        "length": 2
       },
       "matchups": [
         {
@@ -19240,6 +19298,35 @@
             ]
           },
           "winner": "AWAY"
+        },
+        {
+          "year": 2026,
+          "week": 13,
+          "weeks": [
+            13
+          ],
+          "isTwoWeek": false,
+          "matchupPeriodId": 13,
+          "isPlayoff": false,
+          "home": {
+            "teamId": 4,
+            "teamName": "Canadian Geeses",
+            "owner": "Phil Torres",
+            "score": 142.52,
+            "weeklyScores": [
+              142.52
+            ]
+          },
+          "away": {
+            "teamId": 6,
+            "teamName": "Insane in the Ukraine",
+            "owner": "Randell Crawford",
+            "score": 110.2,
+            "weeklyScores": [
+              110.2
+            ]
+          },
+          "winner": "HOME"
         }
       ]
     },
@@ -27276,15 +27363,15 @@
       ]
     },
     "Randell Crawford": {
-      "wins": 13,
+      "wins": 14,
       "losses": 13,
       "ties": 0,
-      "winPercentage": 0.5,
-      "totalGames": 26,
-      "pointsFor": 2690.06,
-      "pointsAgainst": 2647.7799999999997,
-      "avgPointsFor": 103.46384615384615,
-      "avgPointsAgainst": 101.8376923076923,
+      "winPercentage": 0.5185185185185185,
+      "totalGames": 27,
+      "pointsFor": 2832.58,
+      "pointsAgainst": 2757.9799999999996,
+      "avgPointsFor": 104.91037037037037,
+      "avgPointsAgainst": 102.14740740740739,
       "highestScore": 174.0,
       "lowestScore": 45.58,
       "biggestWin": 67.56,
@@ -27292,7 +27379,7 @@
       "longestWinStreak": 4,
       "currentStreak": {
         "type": "WIN",
-        "length": 1
+        "length": 2
       },
       "matchups": [
         {
@@ -28048,6 +28135,35 @@
             ]
           },
           "winner": "AWAY"
+        },
+        {
+          "year": 2026,
+          "week": 13,
+          "weeks": [
+            13
+          ],
+          "isTwoWeek": false,
+          "matchupPeriodId": 13,
+          "isPlayoff": false,
+          "home": {
+            "teamId": 4,
+            "teamName": "Canadian Geeses",
+            "owner": "Phil Torres",
+            "score": 142.52,
+            "weeklyScores": [
+              142.52
+            ]
+          },
+          "away": {
+            "teamId": 6,
+            "teamName": "Insane in the Ukraine",
+            "owner": "Randell Crawford",
+            "score": 110.2,
+            "weeklyScores": [
+              110.2
+            ]
+          },
+          "winner": "HOME"
         }
       ]
     },
@@ -37145,22 +37261,22 @@
     },
     "Ben Bingert": {
       "wins": 10,
-      "losses": 9,
+      "losses": 10,
       "ties": 0,
-      "winPercentage": 0.5263157894736842,
-      "totalGames": 19,
-      "pointsFor": 2032.56,
-      "pointsAgainst": 2017.1000000000004,
-      "avgPointsFor": 106.97684210526316,
-      "avgPointsAgainst": 106.16315789473686,
+      "winPercentage": 0.5,
+      "totalGames": 20,
+      "pointsFor": 2102.72,
+      "pointsAgainst": 2098.0800000000004,
+      "avgPointsFor": 105.136,
+      "avgPointsAgainst": 104.90400000000002,
       "highestScore": 150.76,
       "lowestScore": 60.94,
       "biggestWin": 47.620000000000005,
       "closestWin": 2.219999999999999,
       "longestWinStreak": 4,
       "currentStreak": {
-        "type": "WIN",
-        "length": 4
+        "type": "LOSS",
+        "length": 1
       },
       "matchups": [
         {
@@ -37710,6 +37826,35 @@
             "score": 105.22,
             "weeklyScores": [
               105.22
+            ]
+          },
+          "winner": "HOME"
+        },
+        {
+          "year": 2026,
+          "week": 13,
+          "weeks": [
+            13
+          ],
+          "isTwoWeek": false,
+          "matchupPeriodId": 13,
+          "isPlayoff": false,
+          "home": {
+            "teamId": 12,
+            "teamName": "All You Need Is Love",
+            "owner": "Ben Bingert",
+            "score": 80.98,
+            "weeklyScores": [
+              80.98
+            ]
+          },
+          "away": {
+            "teamId": 3,
+            "teamName": "Taylor and Travis Swift \ud83d\udc51",
+            "owner": "Carl Cummins",
+            "score": 70.16,
+            "weeklyScores": [
+              70.16
             ]
           },
           "winner": "HOME"
@@ -47407,21 +47552,21 @@
     },
     "John Artiglier": {
       "wins": 14,
-      "losses": 2,
+      "losses": 3,
       "ties": 0,
-      "winPercentage": 0.875,
-      "totalGames": 16,
-      "pointsFor": 2013.4,
-      "pointsAgainst": 1664.62,
-      "avgPointsFor": 125.8375,
-      "avgPointsAgainst": 104.03875,
+      "winPercentage": 0.8235294117647058,
+      "totalGames": 17,
+      "pointsFor": 2109.28,
+      "pointsAgainst": 1765.84,
+      "avgPointsFor": 124.07529411764708,
+      "avgPointsAgainst": 103.87294117647059,
       "highestScore": 166.88,
       "lowestScore": 79.96,
       "biggestWin": 70.42,
       "closestWin": 1.3399999999999892,
       "longestWinStreak": 11,
       "currentStreak": {
-        "type": "WIN",
+        "type": "LOSS",
         "length": 1
       },
       "matchups": [
@@ -47885,6 +48030,35 @@
             "score": 96.46,
             "weeklyScores": [
               96.46
+            ]
+          },
+          "winner": "HOME"
+        },
+        {
+          "year": 2026,
+          "week": 13,
+          "weeks": [
+            13
+          ],
+          "isTwoWeek": false,
+          "matchupPeriodId": 13,
+          "isPlayoff": false,
+          "home": {
+            "teamId": 11,
+            "teamName": "Kraft Smack and Cheese",
+            "owner": "John Artiglier",
+            "score": 101.22,
+            "weeklyScores": [
+              101.22
+            ]
+          },
+          "away": {
+            "teamId": 9,
+            "teamName": "Salty Spitoon",
+            "owner": "Ray Engleking",
+            "score": 95.88,
+            "weeklyScores": [
+              95.88
             ]
           },
           "winner": "HOME"
@@ -52119,23 +52293,23 @@
       ]
     },
     "Carl Cummins": {
-      "wins": 9,
+      "wins": 10,
       "losses": 10,
       "ties": 0,
-      "winPercentage": 0.47368421052631576,
-      "totalGames": 19,
-      "pointsFor": 2017.1000000000004,
-      "pointsAgainst": 2032.56,
-      "avgPointsFor": 106.16315789473686,
-      "avgPointsAgainst": 106.97684210526316,
+      "winPercentage": 0.5,
+      "totalGames": 20,
+      "pointsFor": 2098.0800000000004,
+      "pointsAgainst": 2102.72,
+      "avgPointsFor": 104.90400000000002,
+      "avgPointsAgainst": 105.136,
       "highestScore": 139.08,
       "lowestScore": 58.9,
       "biggestWin": 45.540000000000006,
       "closestWin": 10.280000000000001,
       "longestWinStreak": 4,
       "currentStreak": {
-        "type": "LOSS",
-        "length": 4
+        "type": "WIN",
+        "length": 1
       },
       "matchups": [
         {
@@ -52685,6 +52859,35 @@
             "score": 105.22,
             "weeklyScores": [
               105.22
+            ]
+          },
+          "winner": "HOME"
+        },
+        {
+          "year": 2026,
+          "week": 13,
+          "weeks": [
+            13
+          ],
+          "isTwoWeek": false,
+          "matchupPeriodId": 13,
+          "isPlayoff": false,
+          "home": {
+            "teamId": 12,
+            "teamName": "All You Need Is Love",
+            "owner": "Ben Bingert",
+            "score": 80.98,
+            "weeklyScores": [
+              80.98
+            ]
+          },
+          "away": {
+            "teamId": 3,
+            "teamName": "Taylor and Travis Swift \ud83d\udc51",
+            "owner": "Carl Cummins",
+            "score": 70.16,
+            "weeklyScores": [
+              70.16
             ]
           },
           "winner": "HOME"
@@ -57108,22 +57311,22 @@
       ]
     },
     "Ray Engleking": {
-      "wins": 2,
+      "wins": 3,
       "losses": 14,
       "ties": 0,
-      "winPercentage": 0.125,
-      "totalGames": 16,
-      "pointsFor": 1664.62,
-      "pointsAgainst": 2013.4,
-      "avgPointsFor": 104.03875,
-      "avgPointsAgainst": 125.8375,
+      "winPercentage": 0.17647058823529413,
+      "totalGames": 17,
+      "pointsFor": 1765.84,
+      "pointsAgainst": 2109.28,
+      "avgPointsFor": 103.87294117647059,
+      "avgPointsAgainst": 124.07529411764708,
       "highestScore": 141.02,
       "lowestScore": 66.44,
       "biggestWin": 51.88000000000001,
-      "closestWin": 50.60000000000001,
+      "closestWin": 5.340000000000003,
       "longestWinStreak": 1,
       "currentStreak": {
-        "type": "LOSS",
+        "type": "WIN",
         "length": 1
       },
       "matchups": [
@@ -57587,6 +57790,35 @@
             "score": 96.46,
             "weeklyScores": [
               96.46
+            ]
+          },
+          "winner": "HOME"
+        },
+        {
+          "year": 2026,
+          "week": 13,
+          "weeks": [
+            13
+          ],
+          "isTwoWeek": false,
+          "matchupPeriodId": 13,
+          "isPlayoff": false,
+          "home": {
+            "teamId": 11,
+            "teamName": "Kraft Smack and Cheese",
+            "owner": "John Artiglier",
+            "score": 101.22,
+            "weeklyScores": [
+              101.22
+            ]
+          },
+          "away": {
+            "teamId": 9,
+            "teamName": "Salty Spitoon",
+            "owner": "Ray Engleking",
+            "score": 95.88,
+            "weeklyScores": [
+              95.88
             ]
           },
           "winner": "HOME"
@@ -58786,23 +59018,23 @@
       ]
     },
     "Mike Kovacs": {
-      "wins": 3,
+      "wins": 4,
       "losses": 4,
       "ties": 0,
-      "winPercentage": 0.42857142857142855,
-      "totalGames": 7,
-      "pointsFor": 752.28,
-      "pointsAgainst": 814.94,
-      "avgPointsFor": 107.46857142857142,
-      "avgPointsAgainst": 116.42,
+      "winPercentage": 0.5,
+      "totalGames": 8,
+      "pointsFor": 859.62,
+      "pointsAgainst": 891.1400000000001,
+      "avgPointsFor": 107.4525,
+      "avgPointsAgainst": 111.39250000000001,
       "highestScore": 128.34,
       "lowestScore": 91.08,
-      "biggestWin": 15.719999999999999,
+      "biggestWin": 31.14,
       "closestWin": 6.599999999999994,
-      "longestWinStreak": 2,
+      "longestWinStreak": 3,
       "currentStreak": {
         "type": "WIN",
-        "length": 2
+        "length": 3
       },
       "matchups": [
         {
@@ -59007,6 +59239,35 @@
             ]
           },
           "winner": "AWAY"
+        },
+        {
+          "year": 2026,
+          "week": 13,
+          "weeks": [
+            13
+          ],
+          "isTwoWeek": false,
+          "matchupPeriodId": 13,
+          "isPlayoff": false,
+          "home": {
+            "teamId": 14,
+            "teamName": "OnlyIfIHadA2TE",
+            "owner": "Joe Jaramillo",
+            "score": 107.34,
+            "weeklyScores": [
+              107.34
+            ]
+          },
+          "away": {
+            "teamId": 2,
+            "teamName": "Chasing McBride",
+            "owner": "Mike Kovacs",
+            "score": 76.2,
+            "weeklyScores": [
+              76.2
+            ]
+          },
+          "winner": "HOME"
         }
       ]
     },
@@ -60646,23 +60907,23 @@
   },
   "john crawford": {
     "Bill Solecki": {
-      "wins": 1,
+      "wins": 2,
       "losses": 4,
       "ties": 0,
-      "winPercentage": 0.2,
-      "totalGames": 5,
-      "pointsFor": 531.0,
-      "pointsAgainst": 594.0,
-      "avgPointsFor": 106.2,
-      "avgPointsAgainst": 118.8,
+      "winPercentage": 0.3333333333333333,
+      "totalGames": 6,
+      "pointsFor": 657.9,
+      "pointsAgainst": 684.2,
+      "avgPointsFor": 109.64999999999999,
+      "avgPointsAgainst": 114.03333333333335,
       "highestScore": 127.78,
       "lowestScore": 91.96,
-      "biggestWin": 2.8599999999999994,
+      "biggestWin": 36.7,
       "closestWin": 2.8599999999999994,
-      "longestWinStreak": 1,
+      "longestWinStreak": 2,
       "currentStreak": {
         "type": "WIN",
-        "length": 1
+        "length": 2
       },
       "matchups": [
         {
@@ -60809,6 +61070,35 @@
             ]
           },
           "winner": "AWAY"
+        },
+        {
+          "year": 2026,
+          "week": 13,
+          "weeks": [
+            13
+          ],
+          "isTwoWeek": false,
+          "matchupPeriodId": 13,
+          "isPlayoff": false,
+          "home": {
+            "teamId": 13,
+            "teamName": "Paintin Peyton",
+            "owner": "john crawford",
+            "score": 126.9,
+            "weeklyScores": [
+              126.9
+            ]
+          },
+          "away": {
+            "teamId": 1,
+            "teamName": "Bovine University Stampede",
+            "owner": "Bill Solecki",
+            "score": 90.2,
+            "weeklyScores": [
+              90.2
+            ]
+          },
+          "winner": "HOME"
         }
       ]
     },
