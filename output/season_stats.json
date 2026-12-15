@@ -4950,7 +4950,7 @@
       "owners": [
         "Carl Cummins"
       ],
-      "count": 4,
+      "count": 5,
       "tied": false,
       "games": [
         {
@@ -4980,17 +4980,23 @@
           "matchupPeriodId": 12,
           "teamId": 3,
           "score": 141.62
+        },
+        {
+          "owner": "Carl Cummins",
+          "week": 14,
+          "matchupPeriodId": 14,
+          "teamId": 3,
+          "score": 156.54
         }
       ]
     },
     "mostWeeklyLowScores": {
-      "owner": "Ben Bingert",
+      "owner": "john crawford",
       "owners": [
-        "Ben Bingert",
         "john crawford"
       ],
-      "count": 3,
-      "tied": true,
+      "count": 4,
+      "tied": false,
       "games": [
         {
           "owner": "john crawford",
@@ -5014,32 +5020,18 @@
           "score": 57.6
         },
         {
-          "owner": "Ben Bingert",
-          "week": 8,
-          "matchupPeriodId": 8,
-          "teamId": 12,
-          "score": 69.36
-        },
-        {
-          "owner": "Ben Bingert",
-          "week": 9,
-          "matchupPeriodId": 9,
-          "teamId": 12,
-          "score": 84.26
-        },
-        {
-          "owner": "Ben Bingert",
-          "week": 11,
-          "matchupPeriodId": 11,
-          "teamId": 12,
-          "score": 74.66
+          "owner": "john crawford",
+          "week": 14,
+          "matchupPeriodId": 14,
+          "teamId": 13,
+          "score": 78.32
         }
       ]
     },
     "bestBenchWarmers": {
       "owner": "Bill Solecki",
       "teamName": "Bovine University Stampede",
-      "benchPoints": 705.0399999999997
+      "benchPoints": 767.4799999999997
     },
     "weeklyHighPayouts": [
       {
@@ -5106,6 +5098,11 @@
         "owner": "Phil Torres",
         "amount": 10,
         "week": 13
+      },
+      {
+        "owner": "Carl Cummins",
+        "amount": 9,
+        "week": 14
       }
     ],
     "consolationPayouts": [
@@ -5123,6 +5120,11 @@
         "owner": "john crawford",
         "amount": 1,
         "week": 11
+      },
+      {
+        "owner": "Mike Kovacs",
+        "amount": 1,
+        "week": 14
       }
     ],
     "playoffPayouts": [],
@@ -5132,10 +5134,10 @@
           "owner": "Randell Crawford",
           "player": "James Cook III",
           "roundKept": 1,
-          "pointsScored": 425.2,
-          "roundAvgPoints": 419.73,
-          "pointsVsAvg": 5.47,
-          "pointsVsAvgPct": 0.013,
+          "pointsScored": 450.4,
+          "roundAvgPoints": 429.73,
+          "pointsVsAvg": 20.67,
+          "pointsVsAvgPct": 0.0481,
           "verdict": "AVERAGE",
           "droppedMidSeason": false,
           "lastActiveWeek": null,
@@ -5145,10 +5147,10 @@
           "owner": "John Artiglier",
           "player": "Jaxon Smith-Njigba",
           "roundKept": 3,
-          "pointsScored": 502.32,
-          "roundAvgPoints": 244.93,
-          "pointsVsAvg": 257.39,
-          "pointsVsAvgPct": 1.0509,
+          "pointsScored": 540.92,
+          "roundAvgPoints": 253.68,
+          "pointsVsAvg": 287.24,
+          "pointsVsAvgPct": 1.1323,
           "verdict": "STEAL",
           "droppedMidSeason": false,
           "lastActiveWeek": null,
@@ -5158,10 +5160,10 @@
           "owner": "Phil Torres",
           "player": "Kenneth Walker III",
           "roundKept": 4,
-          "pointsScored": 401.8,
-          "roundAvgPoints": 249.97,
-          "pointsVsAvg": 151.83,
-          "pointsVsAvgPct": 0.6074,
+          "pointsScored": 410.8,
+          "roundAvgPoints": 259.5,
+          "pointsVsAvg": 151.3,
+          "pointsVsAvgPct": 0.583,
           "verdict": "STEAL",
           "droppedMidSeason": false,
           "lastActiveWeek": null,
@@ -5172,9 +5174,9 @@
           "player": "David Montgomery",
           "roundKept": 5,
           "pointsScored": 135.4,
-          "roundAvgPoints": 194.91,
-          "pointsVsAvg": -59.51,
-          "pointsVsAvgPct": -0.3053,
+          "roundAvgPoints": 199.62,
+          "pointsVsAvg": -64.22,
+          "pointsVsAvgPct": -0.3217,
           "verdict": "BUST",
           "droppedMidSeason": false,
           "lastActiveWeek": null,
@@ -5184,13 +5186,13 @@
           "owner": "Ray Engleking",
           "player": "Brock Bowers",
           "roundKept": 9,
-          "pointsScored": 249.6,
-          "roundAvgPoints": 171.64,
-          "pointsVsAvg": 77.96,
-          "pointsVsAvgPct": 0.4542,
+          "pointsScored": 256.6,
+          "roundAvgPoints": 176.36,
+          "pointsVsAvg": 80.24,
+          "pointsVsAvgPct": 0.455,
           "verdict": "STEAL",
-          "droppedMidSeason": true,
-          "lastActiveWeek": 11,
+          "droppedMidSeason": false,
+          "lastActiveWeek": null,
           "note": null
         },
         {
@@ -5198,9 +5200,9 @@
           "player": "Javonte Williams",
           "roundKept": 10,
           "pointsScored": 430.6,
-          "roundAvgPoints": 130.52,
-          "pointsVsAvg": 300.08,
-          "pointsVsAvgPct": 2.2991,
+          "roundAvgPoints": 135.68,
+          "pointsVsAvg": 294.92,
+          "pointsVsAvgPct": 2.1736,
           "verdict": "STEAL",
           "droppedMidSeason": false,
           "lastActiveWeek": null,
@@ -5210,10 +5212,10 @@
           "owner": "Mike Kovacs",
           "player": "Jayden Daniels",
           "roundKept": 13,
-          "pointsScored": 300.04,
-          "roundAvgPoints": 248.64,
-          "pointsVsAvg": 51.4,
-          "pointsVsAvgPct": 0.2067,
+          "pointsScored": 314.7,
+          "roundAvgPoints": 257.1,
+          "pointsVsAvg": 57.6,
+          "pointsVsAvgPct": 0.224,
           "verdict": "STEAL",
           "droppedMidSeason": false,
           "lastActiveWeek": null,
@@ -5223,13 +5225,13 @@
           "owner": "Bill Solecki",
           "player": "Bhayshul Tuten",
           "roundKept": 14,
-          "pointsScored": 290.6,
-          "roundAvgPoints": 135.21,
-          "pointsVsAvg": 155.39,
-          "pointsVsAvgPct": 1.1492,
+          "pointsScored": 304.5,
+          "roundAvgPoints": 137.88,
+          "pointsVsAvg": 166.62,
+          "pointsVsAvgPct": 1.2084,
           "verdict": "STEAL",
-          "droppedMidSeason": true,
-          "lastActiveWeek": 12,
+          "droppedMidSeason": false,
+          "lastActiveWeek": null,
           "note": null
         }
       ]

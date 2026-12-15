@@ -118,11 +118,11 @@
         "count": 3
       },
       {
-        "player": "Jacoby Brissett",
+        "player": "Lions D/ST",
         "count": 3
       },
       {
-        "player": "Rams D/ST",
+        "player": "Jacoby Brissett",
         "count": 3
       }
     ]
@@ -3629,6 +3629,15 @@
             ]
           },
           {
+            "player": "Bears D/ST",
+            "teamCount": 3,
+            "teams": [
+              "John Artiglier",
+              "Phil Torres",
+              "john crawford"
+            ]
+          },
+          {
             "player": "Bills D/ST",
             "teamCount": 3,
             "teams": [
@@ -3687,6 +3696,14 @@
             ]
           },
           {
+            "player": "Emanuel Wilson",
+            "teamCount": 2,
+            "teams": [
+              "Randell Crawford",
+              "Joe Jaramillo"
+            ]
+          },
+          {
             "player": "Lions D/ST",
             "teamCount": 2,
             "teams": [
@@ -3716,14 +3733,6 @@
             "teams": [
               "Bill Solecki",
               "Randell Crawford"
-            ]
-          },
-          {
-            "player": "Bears D/ST",
-            "teamCount": 2,
-            "teams": [
-              "John Artiglier",
-              "Phil Torres"
             ]
           },
           {
@@ -3780,6 +3789,14 @@
             "teams": [
               "john crawford",
               "Bill Solecki"
+            ]
+          },
+          {
+            "player": "Spencer Shrader",
+            "teamCount": 2,
+            "teams": [
+              "Carl Cummins",
+              "Ray Engleking"
             ]
           },
           {
@@ -3863,6 +3880,14 @@
             ]
           },
           {
+            "player": "Dalton Kincaid",
+            "teamCount": 2,
+            "teams": [
+              "Carl Cummins",
+              "Mike Kovacs"
+            ]
+          },
+          {
             "player": "Eagles D/ST",
             "teamCount": 2,
             "teams": [
@@ -3873,30 +3898,30 @@
         ],
         "teamTally": {
           "Bill Solecki": 4,
-          "Mike Kovacs": 5,
+          "Mike Kovacs": 6,
           "Ben Bingert": 7,
-          "Joe Jaramillo": 2,
+          "Joe Jaramillo": 3,
           "Carl Cummins": 4,
-          "Ray Engleking": 4,
+          "Ray Engleking": 5,
           "Randell Crawford": 2,
           "Phil Torres": 3,
-          "john crawford": 5,
+          "john crawford": 6,
           "John Artiglier": 2
         },
         "sameWeekAddsFlagged": 0
       }
     },
     "allTimeTeamTally": {
-      "Ray Engleking": 37,
+      "Ray Engleking": 38,
       "John Artiglier": 37,
       "Carl Cummins": 48,
       "Ben Bingert": 36,
       "Bill Solecki": 69,
-      "Mike Kovacs": 53,
+      "Mike Kovacs": 54,
       "Phil Torres": 34,
       "Randell Crawford": 37,
-      "Joe Jaramillo": 15,
-      "john crawford": 15
+      "Joe Jaramillo": 16,
+      "john crawford": 16
     },
     "allTimeSameWeekAddsFlagged": 4
   },
@@ -4020,11 +4045,11 @@
           "count": 3
         },
         {
-          "player": "Jacoby Brissett",
+          "player": "Lions D/ST",
           "count": 3
         },
         {
-          "player": "Rams D/ST",
+          "player": "Jacoby Brissett",
           "count": 3
         }
       ]
@@ -7143,6 +7168,15 @@
               ]
             },
             {
+              "player": "Bears D/ST",
+              "teamCount": 3,
+              "teams": [
+                "John Artiglier",
+                "Phil Torres",
+                "john crawford"
+              ]
+            },
+            {
               "player": "Bills D/ST",
               "teamCount": 3,
               "teams": [
@@ -7201,6 +7235,14 @@
               ]
             },
             {
+              "player": "Emanuel Wilson",
+              "teamCount": 2,
+              "teams": [
+                "Randell Crawford",
+                "Joe Jaramillo"
+              ]
+            },
+            {
               "player": "Lions D/ST",
               "teamCount": 2,
               "teams": [
@@ -7230,14 +7272,6 @@
               "teams": [
                 "Bill Solecki",
                 "Randell Crawford"
-              ]
-            },
-            {
-              "player": "Bears D/ST",
-              "teamCount": 2,
-              "teams": [
-                "John Artiglier",
-                "Phil Torres"
               ]
             },
             {
@@ -7294,6 +7328,14 @@
               "teams": [
                 "john crawford",
                 "Bill Solecki"
+              ]
+            },
+            {
+              "player": "Spencer Shrader",
+              "teamCount": 2,
+              "teams": [
+                "Carl Cummins",
+                "Ray Engleking"
               ]
             },
             {
@@ -7377,6 +7419,14 @@
               ]
             },
             {
+              "player": "Dalton Kincaid",
+              "teamCount": 2,
+              "teams": [
+                "Carl Cummins",
+                "Mike Kovacs"
+              ]
+            },
+            {
               "player": "Eagles D/ST",
               "teamCount": 2,
               "teams": [
@@ -7387,30 +7437,30 @@
           ],
           "teamTally": {
             "Bill Solecki": 4,
-            "Mike Kovacs": 5,
+            "Mike Kovacs": 6,
             "Ben Bingert": 7,
-            "Joe Jaramillo": 2,
+            "Joe Jaramillo": 3,
             "Carl Cummins": 4,
-            "Ray Engleking": 4,
+            "Ray Engleking": 5,
             "Randell Crawford": 2,
             "Phil Torres": 3,
-            "john crawford": 5,
+            "john crawford": 6,
             "John Artiglier": 2
           },
           "sameWeekAddsFlagged": 0
         }
       },
       "allTimeTeamTally": {
-        "Ray Engleking": 31,
+        "Ray Engleking": 32,
         "John Artiglier": 35,
         "Carl Cummins": 36,
         "Ben Bingert": 31,
-        "Mike Kovacs": 49,
+        "Mike Kovacs": 50,
         "Bill Solecki": 51,
         "Phil Torres": 30,
         "Randell Crawford": 33,
-        "Joe Jaramillo": 13,
-        "john crawford": 14
+        "Joe Jaramillo": 14,
+        "john crawford": 15
       },
       "allTimeSameWeekAddsFlagged": 3
     }

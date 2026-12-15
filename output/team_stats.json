@@ -15,14 +15,14 @@
     "teamName": "Bovine University Stampede",
     "abbrev": "STMP",
     "allTeamNames": [
-      "Bovine University Stampede",
       "Scott's ConsolationTots",
-      "Wade Boggs Memorial Team",
-      "Arian Foster 2013",
       "Musconetcong Mantis Men",
       "Barack Obama",
       "Why's This So Sticky?",
-      "Bills New Team Name"
+      "Bills New Team Name",
+      "Arian Foster 2013",
+      "Bovine University Stampede",
+      "Wade Boggs Memorial Team"
     ],
     "playoffYears": [
       2018,
@@ -36,12 +36,12 @@
       2015
     ],
     "seasonsPlayed": 14,
-    "totalGames": 214,
+    "totalGames": 215,
     "regularSeason": {
-      "wins": 116,
+      "wins": 117,
       "losses": 79,
       "ties": 0,
-      "winPercentage": 0.595
+      "winPercentage": 0.597
     },
     "playoffs": {
       "wins": 11,
@@ -50,10 +50,10 @@
       "winPercentage": 0.579
     },
     "overall": {
-      "wins": 127,
+      "wins": 128,
       "losses": 87,
       "ties": 0,
-      "winPercentage": 0.593
+      "winPercentage": 0.595
     },
     "playoffAppearances": 9,
     "championships": 2,
@@ -64,11 +64,11 @@
     ],
     "mostMovesSeason": 53,
     "mostMovesSeasonYear": 2017,
-    "weeksPlayed": 226,
-    "totalPointsFor": 25385.81999999998,
-    "totalPointsAgainst": 24280.100000000017,
-    "avgPointsFor": 112.32663716814152,
-    "avgPointsAgainst": 107.43407079646025,
+    "weeksPlayed": 227,
+    "totalPointsFor": 25501.559999999983,
+    "totalPointsAgainst": 24370.440000000017,
+    "avgPointsFor": 112.3416740088105,
+    "avgPointsAgainst": 107.35876651982386,
     "highestScore": 171.36,
     "lowestScore": 58.7,
     "totalTrades": 2,
@@ -79,8 +79,8 @@
     "longestWinStreak": 10,
     "longestLossStreak": 5,
     "currentStreak": {
-      "type": "LOSS",
-      "length": 2
+      "type": "WIN",
+      "length": 1
     },
     "yearlyRecords": {
       "2013": {
@@ -266,18 +266,18 @@
         "seasonComplete": true
       },
       "2026": {
-        "wins": 6,
+        "wins": 7,
         "losses": 7,
         "ties": 0,
-        "winPercentage": 0.462,
-        "pointsFor": 1331.8200000000002,
-        "pointsAgainst": 1394.8599999999997,
-        "avgPointsFor": 102.44769230769232,
+        "winPercentage": 0.5,
+        "pointsFor": 1447.5600000000002,
+        "pointsAgainst": 1485.1999999999996,
+        "avgPointsFor": 103.39714285714287,
         "madePlayoffs": false,
-        "regularSeasonWins": 6,
+        "regularSeasonWins": 7,
         "regularSeasonLosses": 7,
         "regularSeasonGames": 14,
-        "seasonComplete": false
+        "seasonComplete": true
       }
     },
     "bestOpponent": "Joe Jaramillo",
@@ -578,20 +578,20 @@
     "teamName": "Chasing McBride",
     "abbrev": "GRBG",
     "allTeamNames": [
-      "The Bell Is Dead",
+      "Yobogoya In the Bushes!",
+      "Colonel Sanders McCaffreys",
+      "Its Mike Vick In a Box!",
+      "I wanta Free the NewtMan!",
       "Al Tuck And No Action",
       "Saquonda Forever",
-      "I wanta Free the NewtMan!",
-      "Why Pass to Top Wide Receivers?",
       "Dollar Dollar Bills Y'all",
       "Saquanda Strikes Back",
-      "Chase My Butker",
-      "Less Morals Than Mike Vick",
       "All Aboard The J Train",
-      "Colonel Sanders McCaffreys",
-      "Chasing McBride",
-      "Its Mike Vick In a Box!",
-      "Yobogoya In the Bushes!"
+      "Less Morals Than Mike Vick",
+      "Why Pass to Top Wide Receivers?",
+      "The Bell Is Dead",
+      "Chase My Butker",
+      "Chasing McBride"
     ],
     "playoffYears": [
       2016,
@@ -602,12 +602,12 @@
       2015
     ],
     "seasonsPlayed": 14,
-    "totalGames": 216,
+    "totalGames": 217,
     "regularSeason": {
       "wins": 102,
-      "losses": 101,
+      "losses": 102,
       "ties": 0,
-      "winPercentage": 0.502
+      "winPercentage": 0.5
     },
     "playoffs": {
       "wins": 9,
@@ -617,9 +617,9 @@
     },
     "overall": {
       "wins": 111,
-      "losses": 105,
+      "losses": 106,
       "ties": 0,
-      "winPercentage": 0.514
+      "winPercentage": 0.512
     },
     "playoffAppearances": 6,
     "championships": 2,
@@ -630,11 +630,11 @@
     ],
     "mostMovesSeason": 43,
     "mostMovesSeasonYear": 2018,
-    "weeksPlayed": 228,
-    "totalPointsFor": 24911.580000000005,
-    "totalPointsAgainst": 24561.359999999993,
-    "avgPointsFor": 109.26131578947371,
-    "avgPointsAgainst": 107.7252631578947,
+    "weeksPlayed": 229,
+    "totalPointsFor": 25032.140000000007,
+    "totalPointsAgainst": 24717.899999999994,
+    "avgPointsFor": 109.3106550218341,
+    "avgPointsAgainst": 107.93842794759823,
     "highestScore": 191.2,
     "lowestScore": 12.0,
     "totalTrades": 1,
@@ -646,7 +646,7 @@
     "longestLossStreak": 7,
     "currentStreak": {
       "type": "LOSS",
-      "length": 1
+      "length": 2
     },
     "yearlyRecords": {
       "2013": {
@@ -833,17 +833,17 @@
       },
       "2026": {
         "wins": 6,
-        "losses": 7,
+        "losses": 8,
         "ties": 0,
-        "winPercentage": 0.462,
-        "pointsFor": 1443.0400000000002,
-        "pointsAgainst": 1406.2999999999997,
-        "avgPointsFor": 111.00307692307693,
+        "winPercentage": 0.429,
+        "pointsFor": 1563.6000000000001,
+        "pointsAgainst": 1562.8399999999997,
+        "avgPointsFor": 111.6857142857143,
         "madePlayoffs": false,
         "regularSeasonWins": 6,
-        "regularSeasonLosses": 7,
+        "regularSeasonLosses": 8,
         "regularSeasonGames": 14,
-        "seasonComplete": false
+        "seasonComplete": true
       }
     },
     "bestOpponent": "Ben Bingert",
@@ -889,12 +889,12 @@
     "abbrev": "B00B",
     "allTeamNames": [
       "I Do Respect You Bro",
-      "The HipShire Hobbits",
-      "oh no its John Snooooooow",
-      "19 Problems and Covid is One",
       "Insane in the Ukraine",
+      "19 Problems and Covid is One",
+      "Will Trade Wins For Alcohol",
+      "oh no its John Snooooooow",
       "Erection Protection",
-      "Will Trade Wins For Alcohol"
+      "The HipShire Hobbits"
     ],
     "playoffYears": [
       2024,
@@ -903,12 +903,12 @@
       2023
     ],
     "seasonsPlayed": 14,
-    "totalGames": 215,
+    "totalGames": 216,
     "regularSeason": {
-      "wins": 95,
+      "wins": 96,
       "losses": 110,
       "ties": 0,
-      "winPercentage": 0.463
+      "winPercentage": 0.466
     },
     "playoffs": {
       "wins": 3,
@@ -917,10 +917,10 @@
       "winPercentage": 0.3
     },
     "overall": {
-      "wins": 98,
+      "wins": 99,
       "losses": 117,
       "ties": 0,
-      "winPercentage": 0.456
+      "winPercentage": 0.458
     },
     "playoffAppearances": 4,
     "championships": 0,
@@ -928,11 +928,11 @@
     "championshipYears": [],
     "mostMovesSeason": 23,
     "mostMovesSeasonYear": 2024,
-    "weeksPlayed": 227,
-    "totalPointsFor": 23168.10000000001,
-    "totalPointsAgainst": 23625.800000000003,
-    "avgPointsFor": 102.06211453744497,
-    "avgPointsAgainst": 104.07841409691632,
+    "weeksPlayed": 228,
+    "totalPointsFor": 23286.28000000001,
+    "totalPointsAgainst": 23730.880000000005,
+    "avgPointsFor": 102.1328070175439,
+    "avgPointsAgainst": 104.08280701754389,
     "highestScore": 178.62,
     "lowestScore": 55.32,
     "totalTrades": 0,
@@ -943,7 +943,7 @@
     "longestWinStreak": 9,
     "longestLossStreak": 7,
     "currentStreak": {
-      "type": "LOSS",
+      "type": "WIN",
       "length": 1
     },
     "yearlyRecords": {
@@ -1130,23 +1130,23 @@
         "seasonComplete": true
       },
       "2026": {
-        "wins": 3,
+        "wins": 4,
         "losses": 10,
         "ties": 0,
-        "winPercentage": 0.231,
-        "pointsFor": 1290.56,
-        "pointsAgainst": 1433.4,
-        "avgPointsFor": 99.27384615384615,
+        "winPercentage": 0.286,
+        "pointsFor": 1408.74,
+        "pointsAgainst": 1538.48,
+        "avgPointsFor": 100.62428571428572,
         "madePlayoffs": false,
-        "regularSeasonWins": 3,
+        "regularSeasonWins": 4,
         "regularSeasonLosses": 10,
         "regularSeasonGames": 14,
-        "seasonComplete": false
+        "seasonComplete": true
       }
     },
     "bestOpponent": "Joe Jaramillo",
-    "bestOpponentRecord": "6-2",
-    "bestOpponentWinPct": 0.75,
+    "bestOpponentRecord": "7-2",
+    "bestOpponentWinPct": 0.7777777777777778,
     "worstOpponent": "Ben Bingert",
     "worstOpponentRecord": "4-13",
     "worstOpponentWinPct": 0.23529411764705882,
@@ -1154,14 +1154,14 @@
     "bestSeasonYear": 2023,
     "bestSeasonWins": 10,
     "bestSeasonLosses": 4,
-    "worstSeasonWinPct": 0.35714285714285715,
-    "worstSeasonYear": 2020,
-    "worstSeasonWins": 5,
-    "worstSeasonLosses": 9,
+    "worstSeasonWinPct": 0.2857142857142857,
+    "worstSeasonYear": 2026,
+    "worstSeasonWins": 4,
+    "worstSeasonLosses": 10,
     "mostWinsSeason": 10,
     "mostWinsSeasonYear": 2023,
-    "mostLossesSeason": 9,
-    "mostLossesSeasonYear": 2020,
+    "mostLossesSeason": 10,
+    "mostLossesSeasonYear": 2026,
     "logoUrl": "https://g.espncdn.com/lm-static/logo-packs/ffl/Xmas-AndrewJanik/XMas_15.svg",
     "mostLoyalPlayer": "DK Metcalf",
     "mostLoyalPlayerSeasons": 4,
@@ -1515,15 +1515,15 @@
     "teamName": "Canadian Geeses",
     "abbrev": "CA",
     "allTeamNames": [
-      "Canadian Geeses",
-      "Chef's choclate Salty Balls",
+      "Go Fudge Yourselves",
+      "Skattebo's Ankle",
       "Duke Nukems",
+      "Pickle Ricks",
+      "Hawk Tua",
       "Christmas Devil Krampus",
       "Rafi Bombs",
-      "Skattebo's Ankle",
-      "Hawk Tua",
-      "Go Fudge Yourselves",
-      "Pickle Ricks"
+      "Chef's choclate Salty Balls",
+      "Canadian Geeses"
     ],
     "playoffYears": [
       2016,
@@ -1536,12 +1536,12 @@
       2013
     ],
     "seasonsPlayed": 14,
-    "totalGames": 216,
+    "totalGames": 217,
     "regularSeason": {
-      "wins": 103,
+      "wins": 104,
       "losses": 96,
       "ties": 0,
-      "winPercentage": 0.518
+      "winPercentage": 0.52
     },
     "playoffs": {
       "wins": 7,
@@ -1550,10 +1550,10 @@
       "winPercentage": 0.412
     },
     "overall": {
-      "wins": 110,
+      "wins": 111,
       "losses": 106,
       "ties": 0,
-      "winPercentage": 0.509
+      "winPercentage": 0.512
     },
     "playoffAppearances": 8,
     "championships": 3,
@@ -1565,11 +1565,11 @@
     ],
     "mostMovesSeason": 18,
     "mostMovesSeasonYear": 2014,
-    "weeksPlayed": 228,
-    "totalPointsFor": 24602.06000000001,
-    "totalPointsAgainst": 24587.300000000007,
-    "avgPointsFor": 107.9037719298246,
-    "avgPointsAgainst": 107.83903508771932,
+    "weeksPlayed": 229,
+    "totalPointsFor": 24720.24000000001,
+    "totalPointsAgainst": 24701.460000000006,
+    "avgPointsFor": 107.94864628820964,
+    "avgPointsAgainst": 107.86663755458518,
     "highestScore": 193.9,
     "lowestScore": 45.58,
     "totalTrades": 0,
@@ -1581,7 +1581,7 @@
     "longestLossStreak": 9,
     "currentStreak": {
       "type": "WIN",
-      "length": 1
+      "length": 2
     },
     "yearlyRecords": {
       "2013": {
@@ -1767,18 +1767,18 @@
         "seasonComplete": true
       },
       "2026": {
-        "wins": 8,
+        "wins": 9,
         "losses": 5,
         "ties": 0,
-        "winPercentage": 0.615,
-        "pointsFor": 1495.54,
-        "pointsAgainst": 1377.34,
-        "avgPointsFor": 115.04153846153847,
+        "winPercentage": 0.643,
+        "pointsFor": 1613.72,
+        "pointsAgainst": 1491.5,
+        "avgPointsFor": 115.26571428571428,
         "madePlayoffs": false,
-        "regularSeasonWins": 8,
+        "regularSeasonWins": 9,
         "regularSeasonLosses": 5,
         "regularSeasonGames": 14,
-        "seasonComplete": false
+        "seasonComplete": true
       }
     },
     "bestOpponent": "john crawford",
@@ -1824,12 +1824,12 @@
     "teamName": "Taylor and Travis Swift \ud83d\udc51",
     "abbrev": "CARL",
     "allTeamNames": [
-      "Pussy Power",
-      "Taylor Swift",
-      "Taylor and Travis Swift \ud83d\udc51",
-      "Benching the Whole Team",
+      "Greatest of All Time",
       "Duckman Kowalski",
-      "Greatest of All Time"
+      "Benching the Whole Team",
+      "Pussy Power",
+      "Taylor and Travis Swift \ud83d\udc51",
+      "Taylor Swift"
     ],
     "playoffYears": [
       2016,
@@ -1840,12 +1840,12 @@
       2025
     ],
     "seasonsPlayed": 14,
-    "totalGames": 216,
+    "totalGames": 217,
     "regularSeason": {
-      "wins": 99,
+      "wins": 100,
       "losses": 102,
       "ties": 0,
-      "winPercentage": 0.493
+      "winPercentage": 0.495
     },
     "playoffs": {
       "wins": 11,
@@ -1854,10 +1854,10 @@
       "winPercentage": 0.733
     },
     "overall": {
-      "wins": 110,
+      "wins": 111,
       "losses": 106,
       "ties": 0,
-      "winPercentage": 0.509
+      "winPercentage": 0.512
     },
     "playoffAppearances": 6,
     "championships": 2,
@@ -1868,11 +1868,11 @@
     ],
     "mostMovesSeason": 44,
     "mostMovesSeasonYear": 2022,
-    "weeksPlayed": 228,
-    "totalPointsFor": 24255.43999999999,
-    "totalPointsAgainst": 24336.820000000007,
-    "avgPointsFor": 106.38350877192978,
-    "avgPointsAgainst": 106.74043859649126,
+    "weeksPlayed": 229,
+    "totalPointsFor": 24411.979999999992,
+    "totalPointsAgainst": 24457.38000000001,
+    "avgPointsFor": 106.60253275109167,
+    "avgPointsAgainst": 106.80078602620091,
     "highestScore": 180.0,
     "lowestScore": 60.42,
     "totalTrades": 1,
@@ -1883,7 +1883,7 @@
     "longestWinStreak": 8,
     "longestLossStreak": 10,
     "currentStreak": {
-      "type": "LOSS",
+      "type": "WIN",
       "length": 1
     },
     "yearlyRecords": {
@@ -2070,18 +2070,18 @@
         "seasonComplete": true
       },
       "2026": {
-        "wins": 10,
+        "wins": 11,
         "losses": 3,
         "ties": 0,
-        "winPercentage": 0.769,
-        "pointsFor": 1500.18,
-        "pointsAgainst": 1358.64,
-        "avgPointsFor": 115.39846153846155,
+        "winPercentage": 0.786,
+        "pointsFor": 1656.72,
+        "pointsAgainst": 1479.2,
+        "avgPointsFor": 118.33714285714287,
         "madePlayoffs": false,
-        "regularSeasonWins": 10,
+        "regularSeasonWins": 11,
         "regularSeasonLosses": 3,
         "regularSeasonGames": 14,
-        "seasonComplete": false
+        "seasonComplete": true
       }
     },
     "bestOpponent": "john crawford",
@@ -2090,16 +2090,16 @@
     "worstOpponent": "Bill Solecki",
     "worstOpponentRecord": "8-17",
     "worstOpponentWinPct": 0.32,
-    "bestSeasonWinPct": 0.6666666666666666,
-    "bestSeasonYear": 2017,
-    "bestSeasonWins": 8,
-    "bestSeasonLosses": 4,
+    "bestSeasonWinPct": 0.7857142857142857,
+    "bestSeasonYear": 2026,
+    "bestSeasonWins": 11,
+    "bestSeasonLosses": 3,
     "worstSeasonWinPct": 0.3333333333333333,
     "worstSeasonYear": 2013,
     "worstSeasonWins": 5,
     "worstSeasonLosses": 10,
-    "mostWinsSeason": 9,
-    "mostWinsSeasonYear": 2022,
+    "mostWinsSeason": 11,
+    "mostWinsSeasonYear": 2026,
     "mostLossesSeason": 10,
     "mostLossesSeasonYear": 2013,
     "logoUrl": "output/logos/0fb3b5d0-b103-11f1-a9ca-e132de967fc4.jpg",
@@ -2410,8 +2410,8 @@
     "teamName": "Salty Spitoon",
     "abbrev": "REXY",
     "allTeamNames": [
-      "Rex Grossman Fan Club",
       "Weenie Hut Jr's",
+      "Rex Grossman Fan Club",
       "Salty Spitoon"
     ],
     "playoffYears": [
@@ -2426,12 +2426,12 @@
       2025
     ],
     "seasonsPlayed": 13,
-    "totalGames": 198,
+    "totalGames": 199,
     "regularSeason": {
-      "wins": 102,
+      "wins": 103,
       "losses": 76,
       "ties": 0,
-      "winPercentage": 0.573
+      "winPercentage": 0.575
     },
     "playoffs": {
       "wins": 10,
@@ -2440,10 +2440,10 @@
       "winPercentage": 0.5
     },
     "overall": {
-      "wins": 112,
+      "wins": 113,
       "losses": 86,
       "ties": 0,
-      "winPercentage": 0.566
+      "winPercentage": 0.568
     },
     "playoffAppearances": 9,
     "championships": 3,
@@ -2455,11 +2455,11 @@
     ],
     "mostMovesSeason": 41,
     "mostMovesSeasonYear": 2017,
-    "weeksPlayed": 210,
-    "totalPointsFor": 23577.940000000002,
-    "totalPointsAgainst": 22279.84,
-    "avgPointsFor": 112.27590476190477,
-    "avgPointsAgainst": 106.09447619047619,
+    "weeksPlayed": 211,
+    "totalPointsFor": 23664.280000000002,
+    "totalPointsAgainst": 22358.16,
+    "avgPointsFor": 112.15298578199054,
+    "avgPointsAgainst": 105.96284360189573,
     "highestScore": 188.5,
     "lowestScore": 53.0,
     "totalTrades": 0,
@@ -2470,8 +2470,8 @@
     "longestWinStreak": 8,
     "longestLossStreak": 5,
     "currentStreak": {
-      "type": "LOSS",
-      "length": 5
+      "type": "WIN",
+      "length": 1
     },
     "yearlyRecords": {
       "2014": {
@@ -2643,18 +2643,18 @@
         "seasonComplete": true
       },
       "2026": {
-        "wins": 5,
+        "wins": 6,
         "losses": 8,
         "ties": 0,
-        "winPercentage": 0.385,
-        "pointsFor": 1432.3000000000002,
-        "pointsAgainst": 1411.9400000000003,
-        "avgPointsFor": 110.17692307692309,
+        "winPercentage": 0.429,
+        "pointsFor": 1518.64,
+        "pointsAgainst": 1490.2600000000002,
+        "avgPointsFor": 108.47428571428573,
         "madePlayoffs": false,
-        "regularSeasonWins": 5,
+        "regularSeasonWins": 6,
         "regularSeasonLosses": 8,
         "regularSeasonGames": 14,
-        "seasonComplete": false
+        "seasonComplete": true
       }
     },
     "bestOpponent": "John Artiglier",
@@ -2898,15 +2898,15 @@
     "teamName": "All You Need Is Love",
     "abbrev": "LOVE",
     "allTeamNames": [
-      "The Recycling Ben",
       "All You Need Is Love",
-      "Two Girls One Kupp",
       "Joe Burrow Tiger King",
+      "The Recycling Ben",
       "Just a Chubb Tucker",
-      "We played Week 7, 8 and 13",
-      "Strouds in the Clouds",
       "The Mixon Administration",
       "Chubb Basshole",
+      "We played Week 7, 8 and 13",
+      "Strouds in the Clouds",
+      "Two Girls One Kupp",
       "Mail Fairy"
     ],
     "playoffYears": [
@@ -2917,12 +2917,12 @@
       2024
     ],
     "seasonsPlayed": 10,
-    "totalGames": 156,
+    "totalGames": 157,
     "regularSeason": {
       "wins": 68,
-      "losses": 77,
+      "losses": 78,
       "ties": 0,
-      "winPercentage": 0.469
+      "winPercentage": 0.466
     },
     "playoffs": {
       "wins": 7,
@@ -2932,9 +2932,9 @@
     },
     "overall": {
       "wins": 75,
-      "losses": 81,
+      "losses": 82,
       "ties": 0,
-      "winPercentage": 0.481
+      "winPercentage": 0.478
     },
     "playoffAppearances": 5,
     "championships": 1,
@@ -2944,11 +2944,11 @@
     ],
     "mostMovesSeason": 40,
     "mostMovesSeasonYear": 2017,
-    "weeksPlayed": 162,
-    "totalPointsFor": 17457.4,
-    "totalPointsAgainst": 18122.140000000003,
-    "avgPointsFor": 107.76172839506174,
-    "avgPointsAgainst": 111.86506172839508,
+    "weeksPlayed": 163,
+    "totalPointsFor": 17547.74,
+    "totalPointsAgainst": 18237.880000000005,
+    "avgPointsFor": 107.65484662576688,
+    "avgPointsAgainst": 111.88883435582825,
     "highestScore": 166.72,
     "lowestScore": 45.96,
     "totalTrades": 3,
@@ -2959,7 +2959,7 @@
     "longestWinStreak": 5,
     "longestLossStreak": 7,
     "currentStreak": {
-      "type": "WIN",
+      "type": "LOSS",
       "length": 1
     },
     "yearlyRecords": {
@@ -3091,17 +3091,17 @@
       },
       "2026": {
         "wins": 5,
-        "losses": 8,
+        "losses": 9,
         "ties": 0,
-        "winPercentage": 0.385,
-        "pointsFor": 1220.3200000000002,
-        "pointsAgainst": 1406.9999999999998,
-        "avgPointsFor": 93.87076923076924,
+        "winPercentage": 0.357,
+        "pointsFor": 1310.66,
+        "pointsAgainst": 1522.7399999999998,
+        "avgPointsFor": 93.61857142857143,
         "madePlayoffs": false,
         "regularSeasonWins": 5,
-        "regularSeasonLosses": 8,
+        "regularSeasonLosses": 9,
         "regularSeasonGames": 14,
-        "seasonComplete": false
+        "seasonComplete": true
       }
     },
     "bestOpponent": "Randell Crawford",
@@ -3149,12 +3149,12 @@
     "teamName": "Kraft Smack and Cheese",
     "abbrev": "CHE",
     "allTeamNames": [
-      "RADrigo Is My Homeboy",
-      "Kraft Smack and Cheese",
-      "All You Need is Love",
+      "Davante's Inferno",
       "Goodnight Again My Sweet Prince",
       "Hubba Chubba",
-      "Davante's Inferno"
+      "RADrigo Is My Homeboy",
+      "Kraft Smack and Cheese",
+      "All You Need is Love"
     ],
     "playoffYears": [
       2024,
@@ -3162,12 +3162,12 @@
       2020
     ],
     "seasonsPlayed": 9,
-    "totalGames": 140,
+    "totalGames": 141,
     "regularSeason": {
       "wins": 69,
-      "losses": 65,
+      "losses": 66,
       "ties": 0,
-      "winPercentage": 0.515
+      "winPercentage": 0.511
     },
     "playoffs": {
       "wins": 1,
@@ -3177,9 +3177,9 @@
     },
     "overall": {
       "wins": 70,
-      "losses": 70,
+      "losses": 71,
       "ties": 0,
-      "winPercentage": 0.5
+      "winPercentage": 0.496
     },
     "playoffAppearances": 3,
     "championships": 0,
@@ -3187,11 +3187,11 @@
     "championshipYears": [],
     "mostMovesSeason": 24,
     "mostMovesSeasonYear": 2019,
-    "weeksPlayed": 144,
-    "totalPointsFor": 15958.980000000001,
-    "totalPointsAgainst": 16014.359999999999,
-    "avgPointsFor": 110.82625000000002,
-    "avgPointsAgainst": 111.21083333333333,
+    "weeksPlayed": 145,
+    "totalPointsFor": 16073.140000000001,
+    "totalPointsAgainst": 16132.539999999999,
+    "avgPointsFor": 110.84924137931036,
+    "avgPointsAgainst": 111.25889655172413,
     "highestScore": 203.12,
     "lowestScore": 66.44,
     "totalTrades": 1,
@@ -3202,8 +3202,8 @@
     "longestWinStreak": 5,
     "longestLossStreak": 5,
     "currentStreak": {
-      "type": "WIN",
-      "length": 3
+      "type": "LOSS",
+      "length": 1
     },
     "yearlyRecords": {
       "2018": {
@@ -3320,17 +3320,17 @@
       },
       "2026": {
         "wins": 6,
-        "losses": 7,
+        "losses": 8,
         "ties": 0,
-        "winPercentage": 0.462,
-        "pointsFor": 1460.64,
-        "pointsAgainst": 1536.4,
-        "avgPointsFor": 112.35692307692308,
+        "winPercentage": 0.429,
+        "pointsFor": 1574.8000000000002,
+        "pointsAgainst": 1654.5800000000002,
+        "avgPointsFor": 112.4857142857143,
         "madePlayoffs": false,
         "regularSeasonWins": 6,
-        "regularSeasonLosses": 7,
+        "regularSeasonLosses": 8,
         "regularSeasonGames": 14,
-        "seasonComplete": false
+        "seasonComplete": true
       }
     },
     "bestOpponent": "john crawford",
@@ -3377,21 +3377,21 @@
     "teamName": "OnlyIfIHadA2TE",
     "abbrev": "Yup",
     "allTeamNames": [
-      "Bye Week",
-      "Bye Week Part 2",
+      "Loop, There it is!",
       "OnlyIfIHadA2TE",
-      "Loop, There it is!"
+      "Bye Week",
+      "Bye Week Part 2"
     ],
     "playoffYears": [
       2025
     ],
     "seasonsPlayed": 4,
-    "totalGames": 64,
+    "totalGames": 65,
     "regularSeason": {
       "wins": 29,
-      "losses": 32,
+      "losses": 33,
       "ties": 0,
-      "winPercentage": 0.475
+      "winPercentage": 0.468
     },
     "playoffs": {
       "wins": 0,
@@ -3401,9 +3401,9 @@
     },
     "overall": {
       "wins": 29,
-      "losses": 35,
+      "losses": 36,
       "ties": 0,
-      "winPercentage": 0.453
+      "winPercentage": 0.446
     },
     "playoffAppearances": 1,
     "championships": 0,
@@ -3411,11 +3411,11 @@
     "championshipYears": [],
     "mostMovesSeason": 23,
     "mostMovesSeasonYear": 2023,
-    "weeksPlayed": 64,
-    "totalPointsFor": 6696.999999999999,
-    "totalPointsAgainst": 6743.839999999998,
-    "avgPointsFor": 104.64062499999999,
-    "avgPointsAgainst": 105.37249999999997,
+    "weeksPlayed": 65,
+    "totalPointsFor": 6802.079999999999,
+    "totalPointsAgainst": 6862.019999999999,
+    "avgPointsFor": 104.6473846153846,
+    "avgPointsAgainst": 105.56953846153844,
     "highestScore": 162.72,
     "lowestScore": 55.52,
     "totalTrades": 2,
@@ -3426,7 +3426,7 @@
     "longestWinStreak": 5,
     "longestLossStreak": 6,
     "currentStreak": {
-      "type": "WIN",
+      "type": "LOSS",
       "length": 1
     },
     "yearlyRecords": {
@@ -3474,17 +3474,17 @@
       },
       "2026": {
         "wins": 8,
-        "losses": 5,
+        "losses": 6,
         "ties": 0,
-        "winPercentage": 0.615,
-        "pointsFor": 1328.1999999999998,
-        "pointsAgainst": 1186.2,
-        "avgPointsFor": 102.16923076923075,
+        "winPercentage": 0.571,
+        "pointsFor": 1433.2799999999997,
+        "pointsAgainst": 1304.38,
+        "avgPointsFor": 102.37714285714284,
         "madePlayoffs": false,
         "regularSeasonWins": 8,
-        "regularSeasonLosses": 5,
+        "regularSeasonLosses": 6,
         "regularSeasonGames": 14,
-        "seasonComplete": false
+        "seasonComplete": true
       }
     },
     "bestOpponent": "Ben Bingert",
@@ -3528,17 +3528,17 @@
     "teamName": "Paintin Peyton",
     "abbrev": "CRWD",
     "allTeamNames": [
-      "Peyton the Professor",
-      "Paintin Peyton"
+      "Paintin Peyton",
+      "Peyton the Professor"
     ],
     "playoffYears": [],
     "seasonsPlayed": 4,
-    "totalGames": 64,
+    "totalGames": 65,
     "regularSeason": {
       "wins": 20,
-      "losses": 44,
+      "losses": 45,
       "ties": 0,
-      "winPercentage": 0.312
+      "winPercentage": 0.308
     },
     "playoffs": {
       "wins": 0,
@@ -3548,9 +3548,9 @@
     },
     "overall": {
       "wins": 20,
-      "losses": 44,
+      "losses": 45,
       "ties": 0,
-      "winPercentage": 0.312
+      "winPercentage": 0.308
     },
     "playoffAppearances": 0,
     "championships": 0,
@@ -3558,11 +3558,11 @@
     "championshipYears": [],
     "mostMovesSeason": 19,
     "mostMovesSeasonYear": 2024,
-    "weeksPlayed": 64,
-    "totalPointsFor": 6465.059999999999,
-    "totalPointsAgainst": 7103.9,
-    "avgPointsFor": 101.01656249999998,
-    "avgPointsAgainst": 110.9984375,
+    "weeksPlayed": 65,
+    "totalPointsFor": 6543.379999999998,
+    "totalPointsAgainst": 7190.24,
+    "avgPointsFor": 100.66738461538459,
+    "avgPointsAgainst": 110.61907692307692,
     "highestScore": 152.52,
     "lowestScore": 49.22,
     "totalTrades": 0,
@@ -3573,8 +3573,8 @@
     "longestWinStreak": 3,
     "longestLossStreak": 13,
     "currentStreak": {
-      "type": "WIN",
-      "length": 2
+      "type": "LOSS",
+      "length": 1
     },
     "yearlyRecords": {
       "2023": {
@@ -3621,35 +3621,35 @@
       },
       "2026": {
         "wins": 8,
-        "losses": 5,
+        "losses": 6,
         "ties": 0,
-        "winPercentage": 0.615,
-        "pointsFor": 1481.38,
-        "pointsAgainst": 1471.9000000000003,
-        "avgPointsFor": 113.9523076923077,
+        "winPercentage": 0.571,
+        "pointsFor": 1559.7,
+        "pointsAgainst": 1558.2400000000002,
+        "avgPointsFor": 111.40714285714286,
         "madePlayoffs": false,
         "regularSeasonWins": 8,
-        "regularSeasonLosses": 5,
+        "regularSeasonLosses": 6,
         "regularSeasonGames": 14,
-        "seasonComplete": false
+        "seasonComplete": true
       }
     },
-    "bestOpponent": "Ray Engleking",
-    "bestOpponentRecord": "3-3",
+    "bestOpponent": "Randell Crawford",
+    "bestOpponentRecord": "2-2",
     "bestOpponentWinPct": 0.5,
     "worstOpponent": "Carl Cummins",
     "worstOpponentRecord": "0-7",
     "worstOpponentWinPct": 0.0,
-    "bestSeasonWinPct": 0.2857142857142857,
-    "bestSeasonYear": 2023,
-    "bestSeasonWins": 4,
-    "bestSeasonLosses": 10,
+    "bestSeasonWinPct": 0.5714285714285714,
+    "bestSeasonYear": 2026,
+    "bestSeasonWins": 8,
+    "bestSeasonLosses": 6,
     "worstSeasonWinPct": 0.14285714285714285,
     "worstSeasonYear": 2025,
     "worstSeasonWins": 2,
     "worstSeasonLosses": 12,
-    "mostWinsSeason": 4,
-    "mostWinsSeasonYear": 2023,
+    "mostWinsSeason": 8,
+    "mostWinsSeasonYear": 2026,
     "mostLossesSeason": 12,
     "mostLossesSeasonYear": 2025,
     "logoUrl": "https://g.espncdn.com/lm-static/ffl/images/default_logos/6.svg",
