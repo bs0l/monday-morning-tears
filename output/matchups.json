@@ -34845,5 +34845,145 @@
       14
     ],
     "isTwoWeek": false
+  },
+  {
+    "id": "2026_15_13_1",
+    "year": 2026,
+    "week": 15,
+    "matchupPeriodId": 15,
+    "isPlayoff": true,
+    "playoffType": "WINNERS_BRACKET",
+    "home": {
+      "teamId": 13,
+      "teamName": "Paintin Peyton",
+      "teamAbbrev": "CRWD",
+      "owner": "john crawford",
+      "score": 98.48,
+      "weeklyScores": [
+        98.48
+      ],
+      "adjustment": 0.0
+    },
+    "away": {
+      "teamId": 1,
+      "teamName": "Bovine University Stampede",
+      "teamAbbrev": "STMP",
+      "owner": "Bill Solecki",
+      "score": 96.9,
+      "weeklyScores": [
+        96.9
+      ],
+      "adjustment": 0.0
+    },
+    "winner": "HOME",
+    "weeks": [
+      15
+    ],
+    "isTwoWeek": false
+  },
+  {
+    "id": "2026_15_14_11",
+    "year": 2026,
+    "week": 15,
+    "matchupPeriodId": 15,
+    "isPlayoff": true,
+    "playoffType": "WINNERS_BRACKET",
+    "home": {
+      "teamId": 14,
+      "teamName": "OnlyIfIHadA2TE",
+      "teamAbbrev": "Yup",
+      "owner": "Joe Jaramillo",
+      "score": 135.0,
+      "weeklyScores": [
+        135.0
+      ],
+      "adjustment": 0.0
+    },
+    "away": {
+      "teamId": 11,
+      "teamName": "Kraft Smack and Cheese",
+      "teamAbbrev": "CHE",
+      "owner": "John Artiglier",
+      "score": 113.9,
+      "weeklyScores": [
+        113.9
+      ],
+      "adjustment": 0.0
+    },
+    "winner": "HOME",
+    "weeks": [
+      15
+    ],
+    "isTwoWeek": false
+  },
+  {
+    "id": "2026_15_2_9",
+    "year": 2026,
+    "week": 15,
+    "matchupPeriodId": 15,
+    "isPlayoff": true,
+    "playoffType": "LOSERS_CONSOLATION_LADDER",
+    "home": {
+      "teamId": 2,
+      "teamName": "Chasing McBride",
+      "teamAbbrev": "GRBG",
+      "owner": "Mike Kovacs",
+      "score": 124.94,
+      "weeklyScores": [
+        124.94
+      ],
+      "adjustment": 0.0
+    },
+    "away": {
+      "teamId": 9,
+      "teamName": "Salty Spitoon",
+      "teamAbbrev": "REXY",
+      "owner": "Ray Engleking",
+      "score": 105.08,
+      "weeklyScores": [
+        105.08
+      ],
+      "adjustment": 0.0
+    },
+    "winner": "HOME",
+    "weeks": [
+      15
+    ],
+    "isTwoWeek": false
+  },
+  {
+    "id": "2026_15_12_6",
+    "year": 2026,
+    "week": 15,
+    "matchupPeriodId": 15,
+    "isPlayoff": true,
+    "playoffType": "LOSERS_CONSOLATION_LADDER",
+    "home": {
+      "teamId": 12,
+      "teamName": "All You Need Is Love",
+      "teamAbbrev": "LOVE",
+      "owner": "Ben Bingert",
+      "score": 68.64,
+      "weeklyScores": [
+        68.64
+      ],
+      "adjustment": 0.0
+    },
+    "away": {
+      "teamId": 6,
+      "teamName": "Insane in the Ukraine",
+      "teamAbbrev": "B00B",
+      "owner": "Randell Crawford",
+      "score": 113.5,
+      "weeklyScores": [
+        113.5
+      ],
+      "adjustment": 0.0
+    },
+    "winner": "AWAY",
+    "weeks": [
+      15
+    ],
+    "isTwoWeek": false
   }
 ]

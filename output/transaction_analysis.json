@@ -115,14 +115,14 @@
     "2026": [
       {
         "player": "Browns D/ST",
-        "count": 3
+        "count": 4
       },
       {
         "player": "Lions D/ST",
         "count": 3
       },
       {
-        "player": "Jacoby Brissett",
+        "player": "Bears D/ST",
         "count": 3
       }
     ]
@@ -3647,12 +3647,30 @@
             ]
           },
           {
+            "player": "Kirk Cousins",
+            "teamCount": 3,
+            "teams": [
+              "Randell Crawford",
+              "Bill Solecki",
+              "john crawford"
+            ]
+          },
+          {
             "player": "Omar Cooper Jr.",
             "teamCount": 3,
             "teams": [
               "Randell Crawford",
               "Carl Cummins",
               "Ben Bingert"
+            ]
+          },
+          {
+            "player": "Packers D/ST",
+            "teamCount": 3,
+            "teams": [
+              "Randell Crawford",
+              "john crawford",
+              "Bill Solecki"
             ]
           },
           {
@@ -3685,6 +3703,14 @@
             "teams": [
               "Ray Engleking",
               "Ben Bingert"
+            ]
+          },
+          {
+            "player": "Jalen Coker",
+            "teamCount": 2,
+            "teams": [
+              "Mike Kovacs",
+              "john crawford"
             ]
           },
           {
@@ -3744,14 +3770,6 @@
             ]
           },
           {
-            "player": "Kirk Cousins",
-            "teamCount": 2,
-            "teams": [
-              "Randell Crawford",
-              "Bill Solecki"
-            ]
-          },
-          {
             "player": "T.J. Hockenson",
             "teamCount": 2,
             "teams": [
@@ -3781,6 +3799,14 @@
             "teams": [
               "Joe Jaramillo",
               "Ben Bingert"
+            ]
+          },
+          {
+            "player": "Pat Freiermuth",
+            "teamCount": 2,
+            "teams": [
+              "Ben Bingert",
+              "John Artiglier"
             ]
           },
           {
@@ -3872,14 +3898,6 @@
             ]
           },
           {
-            "player": "Packers D/ST",
-            "teamCount": 2,
-            "teams": [
-              "Randell Crawford",
-              "john crawford"
-            ]
-          },
-          {
             "player": "Dalton Kincaid",
             "teamCount": 2,
             "teams": [
@@ -3894,34 +3912,42 @@
               "john crawford",
               "Phil Torres"
             ]
+          },
+          {
+            "player": "Pat Bryant",
+            "teamCount": 2,
+            "teams": [
+              "Mike Kovacs",
+              "Carl Cummins"
+            ]
           }
         ],
         "teamTally": {
-          "Bill Solecki": 4,
+          "Bill Solecki": 5,
           "Mike Kovacs": 6,
           "Ben Bingert": 7,
           "Joe Jaramillo": 3,
-          "Carl Cummins": 4,
+          "Carl Cummins": 5,
           "Ray Engleking": 5,
+          "john crawford": 8,
           "Randell Crawford": 2,
           "Phil Torres": 3,
-          "john crawford": 6,
-          "John Artiglier": 2
+          "John Artiglier": 3
         },
         "sameWeekAddsFlagged": 0
       }
     },
     "allTimeTeamTally": {
       "Ray Engleking": 38,
-      "John Artiglier": 37,
-      "Carl Cummins": 48,
+      "John Artiglier": 38,
+      "Carl Cummins": 49,
       "Ben Bingert": 36,
-      "Bill Solecki": 69,
+      "Bill Solecki": 70,
       "Mike Kovacs": 54,
       "Phil Torres": 34,
       "Randell Crawford": 37,
       "Joe Jaramillo": 16,
-      "john crawford": 16
+      "john crawford": 18
     },
     "allTimeSameWeekAddsFlagged": 4
   },
